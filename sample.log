@@ -1,0 +1,7 @@
+2026-12-15 21:00:01 INFO Server started
+2026-12-15 22:10:05 ERROR Database connection failed for user 12
+2026-12-15 22:11:09 ERROR Database connection failed for user 48
+2026-12-15 22:12:30 ERROR Database connection failed for user 7
+2026-12-15 23:05:00 ERROR Payment request timeout after 30 seconds
+2026-12-15 23:09:41 ERROR Payment request timeout after 60 seconds
+2026-12-16 00:15:00 WARNING Disk almost full
